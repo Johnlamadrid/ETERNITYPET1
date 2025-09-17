@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recuerdos de Mascotas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Encabezado -->
+  <header>
+  <div class="header-content">
+    <img src="img/pet1.jpeg" alt="Imagen izquierda" class="header-img left">
+    
+    <div class="header-text">
+       <h1>💙 ETERNITYPED 🐾</h1>
+    <p class="subtitulo">La pérdida de una mascota deja un vacío emocional difícil de sobrellevar. 
+        EternityPet nace como una propuesta tecnológica y humanizada, que busca transformar el dolor 
+        en una experiencia inmersiva de acompañamiento y memoria, ofreciendo a las familias una forma 
+        innovadora de revivir los momentos más especiales con sus compañeros de vida.</p>
+    </div>
+    
+    <img src="img/pet2.jpeg" alt="Imagen derecha" class="header-img right">
+  </div>
+</header>
+  <!-- Sección principal -->
+  <main>
+    <section class="intro">
+      <h2>¿Qué proponemos?</h2>
+      <p>
+        Un metaverso en realidad virtual que permite a los dueños:
+        Revivir momentos con sus mascotas fallecidas.
+        Crear un avatar digital realista.
+        Tener espacios inmersivos de recuerdo y acompañamiento.
+      </p>
+    </section>
+
+    <!-- Formulario -->
+    <section class="formulario">
+      <h2>Crear un recuerdo</h2>
+      <form id="memoryForm">
+        <input type="text" id="petName" placeholder="Nombre de tu mascota" required>
+        <textarea id="petMemory" placeholder="Escribe un recuerdo especial..." required></textarea>
+        <input type="file" id="petPhoto" accept="image/*">
+        <button type="submit">Guardar Recuerdo</button>
+      </form>
+    </section>
+
+    <!-- Galería de recuerdos -->
+    <section class="galeria">
+      <h2>🌌 Galería de recuerdos</h2>
+      <div id="memoryList" class="memory-list"></div>
+    </section>
+  </main>
+  <!-- presentación-->
+<section class="galeria">
+  <h2>PRESENTACIÓN</h2>
+  <div id="memoryList" class="memory-list"></div>
+  <div class="link-presentacion">
+    <a href="presentacion.html">✨ Ver presentación a pantalla completa ✨</a>
+  </div>
+</section>
+
+  <!-- Footer -->
+  <footer>
+    <p>✨ Con amor para quienes nos dieron todo su cariño ✨</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
